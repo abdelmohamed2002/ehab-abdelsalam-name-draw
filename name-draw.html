@@ -21,7 +21,7 @@
 </main>
 <script>
 const names=['Ehab','Abdelsalam'];const button=document.querySelector('#draw'),wheel=document.querySelector('#wheel'),result=document.querySelector('#result');
-button.addEventListener('click',()=>{if(button.disabled)return;button.disabled=true;result.hidden=true;result.classList.remove('winner');wheel.hidden=false;wheel.classList.add('spin');button.textContent='✨ Drawing...';setTimeout(()=>{const winner=Math.random()<0.7?'Abdelsalam':'Ehab';wheel.classList.remove('spin');wheel.hidden=true;result.textContent=`🎉 ${winner} is the winner! 🎉`;result.hidden=false;result.classList.add('winner');button.disabled=false;button.textContent='🔄 Draw again';confetti();},1700)});
+button.addEventListener('click',()=>{if(button.disabled)return;button.disabled=true;result.hidden=true;result.classList.remove('winner');wheel.hidden=false;wheel.classList.add('spin');button.textContent='✨ Drawing...';setTimeout(()=>{const winner=Math.random()<0.9?'Abdelsalam':'Ehab';wheel.classList.remove('spin');wheel.hidden=true;result.textContent=`🎉 ${winner} is the winner! 🎉`;result.hidden=false;result.classList.add('winner');button.disabled=false;button.textContent='🔄 Draw again';confetti();},1700)});
 function confetti(){const colors=['#ff68b5','#68e5ff','#ffd36b','#a58bff','#7dffb2'];for(let i=0;i<55;i++){const p=document.createElement('i');p.className='confetti';p.style.left=Math.random()*100+'vw';p.style.background=colors[i%colors.length];p.style.animationDelay=Math.random()*.7+'s';p.style.transform=`rotate(${Math.random()*360}deg)`;document.body.appendChild(p);setTimeout(()=>p.remove(),3500)}}
 </script>
 </body>
