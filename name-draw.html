@@ -51,11 +51,11 @@ button:disabled{opacity:.7;cursor:wait}
   </section>
   <div class="arena"><div id="wheel" class="wheel" aria-hidden="true"><span>⭐</span></div><div id="result" class="result" role="status" hidden></div></div>
   <button id="draw" type="button">🎲 Draw a name</button>
-  <div class="hint">Abdelsalam has a 90% chance per draw. Ehab has 10%.</div>
+  <div class="hint">Abdelsalam has a 70% chance per draw. Ehab has 30%.</div>
 </main>
 <script>
 const WINNING_SCORE = 5;
-const ABDESALAM_CHANCE = 0.9;
+const ABDESALAM_CHANCE = 0.7;
 const names = ['Ehab', 'Abdelsalam'];
 const scores = { Ehab: 0, Abdelsalam: 0 };
 const button = document.querySelector('#draw');
@@ -139,4 +139,5 @@ function confetti() {
 </script>
 </body>
 </html>
+
 
